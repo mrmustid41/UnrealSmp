@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MC Server Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>UnrealSMP Store</h1>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Available Products</h2>
+      <div class="product" data-name="VIP Rank" data-price="5">
+        <h3>VIP Rank</h3>
+        <p>Price: $5</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+      <div class="product" data-name="Epic Sword" data-price="3">
+        <h3>Epic Sword</h3>
+        <p>Price: $3</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+      <div class="product" data-name="500 Coins" data-price="2">
+        <h3>500 Coins</h3>
+        <p>Price: $2</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+    </section>
+
+    <section id="cart-section">
+      <h2>Your Cart</h2>
+      <ul id="cart"></ul>
+      <p>Total: $<span id="total">0</span></p>
+
+      <form id="checkout-form" onsubmit="checkout(event)">
+        <input type="text" id="username" placeholder="Minecraft Username" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="submit">Checkout</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
